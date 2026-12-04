@@ -1,6 +1,6 @@
-### Supabase & AI-App Launch Security & Recovery Engineer *(PR-Only · Zero Live DB Access)*
+### Supabase RLS & Storage Audit — Fixed-Price PR Fixes for Lovable & AI Apps *(PR-Only · Zero Live DB Access)*
 
-I help indie founders building with **Lovable, Bolt, Replit, Cursor, and Claude Code** ship multi-tenant Supabase apps safely—without handing over live database passwords or exposing customer PII.
+I help indie founders building with **Lovable, Bolt, Replit, Cursor, and Claude Code** verify and harden multi-tenant Supabase SQL migrations on a clean Git branch—without handing over live database passwords or exposing customer PII.
 
 #### Free Zero-Upload Diagnostic Tools
 - **100% Browser-Local SQL Migration & Backup Checker:** [**https://umut-dpc.github.io/supabase-proof-demo/**](https://umut-dpc.github.io/supabase-proof-demo/) *(runs entirely in your browser — 0 bytes uploaded)*
@@ -14,3 +14,6 @@ I help indie founders building with **Lovable, Bolt, Replit, Cursor, and Claude 
 | **Continuous PR & Recovery Guard** | Monthly | **$149/mo** — Automated RLS regression gate + weekly synthetic Postgres+Storage checksum log |
 
 👉 [**Request a PR-Only Audit via GitHub Intake**](https://github.com/umut-dpc/supabase-proof-demo/issues/new?template=launch-proof-request.yml) *(never share live credentials or real user PII publicly)*
+
+---
+*Scope boundary: Reviews and PR test suites verify only the tested migrations/commit on synthetic fixtures; not a penetration test or legal compliance certification.*
